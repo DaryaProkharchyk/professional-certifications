@@ -36,6 +36,16 @@ A collection of my professional qualifications and completed technical training 
 
 [View certificate (PDF)](web-development/Code-Institute-Coding-Challenge.pdf)
 
+## Professional Assessments & Recognition
+
+### micro1 — AI Interview Recognition
+
+- **Issuer:** micro1
+- **Issued:** December 9, 2026
+- **Achievement:** Outstanding performance during micro1's AI interview.
+
+[View certificate](professional-assessments/micro1-AI-Interview-Certificate.webp)
+
 ---
 
 This repository will be updated as I complete further professional development in software testing, automation and AI.

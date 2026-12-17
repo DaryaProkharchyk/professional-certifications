@@ -36,6 +36,17 @@ A collection of my professional qualifications and completed technical training 
 
 [View certificate (PDF)](web-development/Code-Institute-Coding-Challenge.pdf)
 
+## Artificial Intelligence & AI-Assisted Quality Engineering
+
+### Claude 101 — Claude Academy (Anthropic)
+
+- **Issuer:** Claude Academy
+- **Issued:** 17 December 2026
+- **Achievement:** Course completion badge.
+- **Focus:** Foundational Claude AI learning as part of ongoing professional development in AI-assisted quality engineering.
+
+[Verify course completion badge](https://academy.claude.com/verify/979e5767c3a6db1d078bc7d3b438e5ab)
+
 ## Professional Assessments & Recognition
 
 ### micro1 — AI Interview Recognition

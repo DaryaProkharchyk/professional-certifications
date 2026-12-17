@@ -45,6 +45,8 @@ A collection of my professional qualifications and completed technical training 
 - **Achievement:** Course completion badge.
 - **Focus:** Foundational Claude AI learning as part of ongoing professional development in AI-assisted quality engineering.
 
+[View course completion badge (PDF)](artificial-intelligence/claude-academy-badge-claude-101.pdf)
+
 [Verify course completion badge](https://academy.claude.com/verify/979e5767c3a6db1d078bc7d3b438e5ab)
 
 ## Professional Assessments & Recognition
